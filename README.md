@@ -1,127 +1,97 @@
 <div align="center">
 
-<pre>
- _    _   ___  ___  ____   __  ___  ____
-| |  | | / _ \| _ \/ __|  / / / _ \|  _ \
-| |__| || (_) | |) \__ \ / / | (_) | |_) |
- \____/  \___/|___/|___//_/   \___/|____/
-</pre>
+# Wardz
 
-### ROBLOX LUA DEV // REPO MAINTENANCE MODE: ON
+**Roblox Lua developer** · script, tooling, dan sesekali repo eksperimen.
 
-[![Discord](https://img.shields.io/badge/DISCORD-connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE)
-[![GitHub](https://img.shields.io/badge/GITHUB-wardz25-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/wardz25)
-[![Roblox](https://img.shields.io/badge/ROBLOX-Wardzyx-000000?style=for-the-badge&logo=roblox&logoColor=00FF41)](https://www.roblox.com/users/8102008768/profile)
+[![Discord](https://img.shields.io/badge/Discord-Join%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE)
+[![GitHub](https://img.shields.io/badge/GitHub-wardz25-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wardz25)
+[![Roblox](https://img.shields.io/badge/Roblox-Wardzyx-00A2FF?style=flat-square&logo=roblox&logoColor=white)](https://www.roblox.com/users/8102008768/profile)
 
-> $ whoami
-> wardz — lua dev, shell wrapper, repo goblin
-> $ cat bio.txt
-> what you doing in my repo dude lol :3
+_"what you doing in my repo dude lol :3"_
 
 </div>
 
 ---
 
-## > DISCORD
+## Discord
 
-```
-┌────────────────────────────────────────────┐
-│  JOIN THE SERVER     ████████████  ONLINE  │
-│  https://discord.gg/YOUR_INVITE            │
-│  DM  : https://discord.com/users/YOUR_ID   │
-└────────────────────────────────────────────┘
-```
+Mau ngobrol soal script, project, atau mau tanya-tanya? Mampir ke server:
 
-<table>
-<tr>
-<td align="center">
-<a href="https://discord.gg/YOUR_INVITE">
-<img src="https://img.shields.io/badge/JOIN-SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="join">
-</a>
-</td>
-<td align="center">
-<a href="https://discord.com/users/YOUR_DISCORD_ID">
-<img src="https://img.shields.io/badge/DM-WARDZ-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="dm">
-</a>
-</td>
-</tr>
-</table>
+- **[Join Discord server](https://discord.gg/YOUR_INVITE)**
+- **[Kirim DM](https://discord.com/users/YOUR_DISCORD_ID)**
 
 <!--
-GANTI:
-  YOUR_INVITE     -> kode invite server
-  YOUR_ID / YOUR_DISCORD_ID -> numeric Discord user ID
-Widget (_opsional_): https://discord.com/api/guilds/SERVER_ID/widget.png?style=banner2
+GANTI YOUR_INVITE dan YOUR_DISCORD_ID.
+Kalau mau widget server:
+[![Discord Widget](https://discord.com/api/guilds/YOUR_SERVER_ID/widget.png?style=banner2)](https://discord.gg/YOUR_INVITE)
 -->
 
 ---
 
-## > STATS
+## Stats
 
 <div align="center">
 
-[![stats](https://github-readme-stats.vercel.app/api?username=wardz25&include_all_commits=true&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=wardz25&include_all_commits=true&theme=github_dark&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950)](https://github.com/anuraghazra/github-readme-stats)
 
-[![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wardz25&layout=compact&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/anuraghazra/github-readme-stats)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wardz25&layout=compact&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/anuraghazra/github-readme-stats)
 
-[![activity](https://github-readme-activity-graph.vercel.app/graph?username=wardz25&theme=github-dark&color=00FF41&line=00FF41&point=FFFFFF&hide_border=true&height=180)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=wardz25&theme=github-dark&color=58A6FF&line=3FB950&point=58A6FF&hide_border=true&height=160)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
 ---
 
-## > STACK
+## Tech stack
 
 <div align="center">
 
-![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=00FF41)
-![Shell](https://img.shields.io/badge/Shell-000000?style=for-the-badge&logo=gnubash&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
-
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-000000?style=for-the-badge&logo=cloudflareworkers&logoColor=F68220)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-89E051?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F68220?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## > LS REPOS
+## Selected work
+
+| Repo | Bahasa | Link |
+| --- | --- | --- |
+| sphinxhub | Lua | [buka](https://github.com/wardz25/sphinxhub) |
+| updater | Lua | [buka](https://github.com/wardz25/updater) |
+| hydra-clone | Lua | [buka](https://github.com/wardz25/hydra-clone) |
+| efhub | Lua | [buka](https://github.com/wardz25/efhub) |
+| reconnect-rblx | Shell | [buka](https://github.com/wardz25/reconnect-rblx) |
+| clone-reconnect | Shell | [buka](https://github.com/wardz25/clone-reconnect) |
 
 <div align="center">
 
-[![sphinxhub](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=sphinxhub&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/sphinxhub)
-[![updater](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=updater&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/updater)
-
-[![hydra-clone](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=hydra-clone&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/hydra-clone)
-[![reconnect-rblx](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=reconnect-rblx&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/reconnect-rblx)
-
-[![efhub](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=efhub&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/efhub)
-[![clone-reconnect](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=clone-reconnect&theme=dark&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003B16&bg_color=0D1117)](https://github.com/wardz25/clone-reconnect)
+[![sphinxhub](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=sphinxhub&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/sphinxhub)
+[![updater](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=updater&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/updater)
+[![hydra-clone](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=hydra-clone&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/hydra-clone)
 
 </div>
 
 ---
 
-## > CONTACT
+## Kontak
 
-```
-discord  :: https://discord.gg/YOUR_INVITE
-dm       :: https://discord.com/users/YOUR_DISCORD_ID
-github   :: https://github.com/wardz25
-roblox   :: https://www.roblox.com/users/8102008768/profile
-email    :: YOUR_EMAIL@example.com
-```
+- 💬 Discord: **[server](https://discord.gg/YOUR_INVITE)** · **[DM](https://discord.com/users/YOUR_DISCORD_ID)**
+- 🐙 GitHub: **[wardz25](https://github.com/wardz25)**
+- 🎮 Roblox: **[Wardzyx](https://www.roblox.com/users/8102008768/profile)**
+- ✉️ Email: **YOUR_EMAIL@example.com**
 
 ---
 
 <div align="center">
 
-$ echo "terima kasih sudah mampir :3"
-
-<sub>wardz@github:~# _</sub>
+<sub>Terima kasih sudah mampir. ⭐ kalau berguna.</sub>
 
 </div>
