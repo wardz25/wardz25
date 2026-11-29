@@ -60,27 +60,6 @@ Kalau mau widget server:
 
 ---
 
-## Selected work
-
-| Repo | Bahasa | Link |
-| --- | --- | --- |
-| sphinxhub | Lua | [buka](https://github.com/wardz25/sphinxhub) |
-| updater | Lua | [buka](https://github.com/wardz25/updater) |
-| hydra-clone | Lua | [buka](https://github.com/wardz25/hydra-clone) |
-| efhub | Lua | [buka](https://github.com/wardz25/efhub) |
-| reconnect-rblx | Shell | [buka](https://github.com/wardz25/reconnect-rblx) |
-| clone-reconnect | Shell | [buka](https://github.com/wardz25/clone-reconnect) |
-
-<div align="center">
-
-[![sphinxhub](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=sphinxhub&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/sphinxhub)
-[![updater](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=updater&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/updater)
-[![hydra-clone](https://github-readme-stats.vercel.app/api/pin/?username=wardz25&repo=hydra-clone&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/wardz25/hydra-clone)
-
-</div>
-
----
-
 ## Kontak
 
 - 💬 Discord: **[server](https://discord.gg/YOUR_INVITE)** · **[DM](https://discord.com/users/YOUR_DISCORD_ID)**
