@@ -37,7 +37,7 @@ Kalau mau widget server:
 
 [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wardz25&layout=compact&theme=github_dark&title_color=58A6FF&text_color=C9D1D9)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=wardz25&theme=github-dark&color=58A6FF&line=3FB950&point=58A6FF&hide_border=true&height=160)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Streak](https://streak-stats.demolab.com/?user=wardz25&theme=github_dark)](https://github.com/wardz25)
 
 </div>
 
